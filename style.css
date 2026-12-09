@@ -1,0 +1,75 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* Адаптивная сетка */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Карточки */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 20px;
+    box-shadow: 0 3px 8px #cccccc;
+}
+
+/* Большие карточки */
+.big {
+    grid-column: span 2;
+}
+
+.tall {
+    grid-row: span 2;
+}
+
+/* Цвета карточек */
+.card:nth-child(1) {
+    background-color: #b8d8ff;
+}
+
+.card:nth-child(2) {
+    background-color: #d6c5ff;
+}
+
+.card:nth-child(3) {
+    background-color: #bdeacb;
+}
+
+.card:nth-child(4) {
+    background-color: #ffdfb5;
+}
+
+.card:nth-child(5) {
+    background-color: #ffc5d5;
+}
+
+.card:nth-child(6) {
+    background-color: #c5e8e8;
+}
+
+/* Для маленьких экранов */
+@media (max-width: 500px) {
+    .big {
+        grid-column: span 1;
+    }
+
+    .tall {
+        grid-row: span 1;
+    }
+}
